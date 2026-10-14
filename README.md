@@ -44,20 +44,22 @@ I’m especially interested in **tools for businesses**, experimental projects, 
 * Tools and systems for businesses
 * Experimental projects and prototypes
 * Web applications that solve real problems
-I particularly enjoy working on **software architecture and implementing UI/UX**, even though design itself is not my strongest skill.
+* I particularly enjoy working on **software architecture and implementing UI/UX**, even though design itself is not my strongest skill.
 
 ---
 
 ## Achievements
 
-🏆 2x Hackathon Winner
+🏆 3× Hackathon Winner · 🥉 2× Hackathon Podium
 
 Projects I’ve worked on include:
-* Web Games
-* Library management systems
+* Business tools and administrative systems
+* Static websites and dynamic web applications
+* Experimental projects and technical prototypes
 * E-commerce platforms
+* Library management systems
 * Inventory management systems
-* Static and dynamic websites
+* Interactive games
 
 ---
 
