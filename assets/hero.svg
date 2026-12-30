@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="330" viewBox="0 0 1400 330">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b32"/><stop offset="1" stop-color="#172b47"/></linearGradient><linearGradient id="accent" x1="0" x2="1"><stop stop-color="#58d6c7"/><stop offset="1" stop-color="#b8e986"/></linearGradient></defs>
+<rect width="1400" height="330" rx="28" fill="url(#bg)"/><circle cx="1190" cy="160" r="185" fill="#58d6c7" opacity=".07"/><circle cx="1190" cy="160" r="123" fill="none" stroke="#58d6c7" stroke-opacity=".28" stroke-width="2"/><circle cx="1190" cy="160" r="82" fill="none" stroke="#b8e986" stroke-opacity=".42" stroke-width="2"/>
+<path d="M1020 76h85v40h80v38h45m-235 93h70v-35h100v-42h85" fill="none" stroke="#58d6c7" stroke-opacity=".42" stroke-width="3"/><g fill="#b8e986"><circle cx="1020" cy="76" r="6"/><circle cx="1230" cy="154" r="6"/><circle cx="1020" cy="247" r="6"/><circle cx="1400" cy="170" r="6"/></g>
+<text x="76" y="112" fill="#58d6c7" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="5">WEB DEVELOPER · MONTERREY, MX</text>
+<text x="76" y="190" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="58" font-weight="700">Cesar Oliva</text>
+<text x="80" y="239" fill="#c7d3e5" font-family="Arial,sans-serif" font-size="23">Frontend · Business tools · Practical software</text>
+<rect x="76" y="276" width="72" height="5" rx="2.5" fill="url(#accent)"/><rect x="158" y="276" width="28" height="5" rx="2.5" fill="#58d6c7" opacity=".38"/>
+</svg>
