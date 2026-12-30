@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="regionerate: plataforma para reforestar Nuevo León con especies nativas por ecorregión y registro de cada árbol plantado con datos oficiales. Stack: Next.js, Convex, Three.js y Tailwind.">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="regionerate: reforest Nuevo León one tree at a time, with native species for each ecoregion and a record of every tree planted, backed by official data across 51 municipalities. Stack: Next.js, Convex, Three.js, and Tailwind.">
 <defs>
 <clipPath id="cardClip"><rect x="1" y="1" width="718" height="358" rx="24"/></clipPath>
 <pattern id="rgGrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#6fdc9f" stroke-width="1" opacity="0.05"/></pattern>
@@ -35,12 +35,12 @@
   <circle cx="19" cy="21" r="10" fill="#123b2e" stroke="#2f8a6d" stroke-width="1"/>
   <path d="M19 27.5v-5.5M19 23c-3.6 0-5.4-2.4-5.4-4.8 3.4 0 5.4 1.8 5.4 4.8zM19 21.6c0-3 2-4.8 5.2-4.8 0 3-1.9 4.8-5.2 4.8z" fill="#52dfa7" stroke="#52dfa7" stroke-width="1" stroke-linejoin="round"/>
   <text x="35" y="19" font-size="9.4" font-weight="700" letter-spacing="1.3" fill="#7ee0aa">LINARES</text>
-  <text x="35" y="33" font-size="12.6" font-weight="700" fill="#f4fbf7">Naranjo</text>
-  <text x="35" y="48" font-size="9.6" font-family="'Courier New', Courier, monospace" fill="#9cc9b7">NATIVA · 6M</text>
+  <text x="35" y="33" font-size="11.8" font-weight="700" fill="#f4fbf7">Orange tree</text>
+  <text x="35" y="48" font-size="9.6" font-family="'Courier New', Courier, monospace" fill="#9cc9b7">NATIVE · 6M</text>
 </g>
 <g transform="translate(573,262)">
   <rect x="0" y="0" width="108" height="40" rx="10" fill="#0a211a" stroke="#245245" stroke-width="1.1"/>
-  <text x="12" y="16" font-size="8.6" font-weight="700" letter-spacing="1.4" fill="#7ee0aa">ECORREGIÓN</text>
+  <text x="12" y="16" font-size="8.6" font-weight="700" letter-spacing="1.4" fill="#7ee0aa">ECOREGION</text>
   <text x="12" y="30.5" font-size="11.2" font-weight="700" fill="#e4f4ec">Sierra Madre</text>
 </g>
 <g transform="translate(470,300)">
@@ -50,34 +50,29 @@
 </g>
 <rect x="1.25" y="1.25" width="717.5" height="357.5" rx="23.7" fill="none" stroke="#22523f" stroke-width="1.5"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<rect x="40" y="33" width="36" height="28" rx="9" fill="#16b877"/>
-<text x="58" y="52" text-anchor="middle" font-size="13.5" font-weight="700" fill="#062018" letter-spacing=".4">02</text>
-<text x="88" y="51.5" fill="#7ee0aa" font-size="12.3" font-weight="700" letter-spacing="2">REFORESTACIÓN INTELIGENTE</text>
+<text x="40" y="51.5" fill="#7ee0aa" font-size="12.3" font-weight="700" letter-spacing="2">SMART REFORESTATION</text>
 <g>
-    <rect x="536" y="33" width="144" height="28" rx="14" fill="rgba(22,184,119,.12)" stroke="rgba(111,220,159,.55)" stroke-width="1.2"/>
-    <circle cx="552" cy="47" r="3.2" fill="#3fe0a0"/>
-    <text x="562" y="51.2" fill="#c9f5df" font-size="11" font-weight="700" letter-spacing="1.15">51 MUNICIPIOS</text>
+    <rect x="509" y="33" width="171" height="28" rx="14" fill="rgba(22,184,119,.12)" stroke="rgba(111,220,159,.55)" stroke-width="1.2"/>
+    <circle cx="525" cy="47" r="3.2" fill="#3fe0a0"/>
+    <text x="535" y="51.2" fill="#c9f5df" font-size="11" font-weight="700" letter-spacing="1.15">51 MUNICIPALITIES</text>
   </g>
-<text x="40" y="125" fill="#f4fbf7" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" letter-spacing="-.5">regionerate</text>
-<text x="40" y="161" font-family="Arial, Helvetica, sans-serif" font-size="16.4" font-weight="700"><tspan fill="#f4fbf7">Reforestemos </tspan><tspan fill="#7ee0aa">Nuevo León</tspan><tspan fill="#f4fbf7">, un árbol a la vez.</tspan></text>
-<text x="40" y="195" fill="#a5c8b8" font-size="15.5" font-weight="400">Especies nativas por ecorregión y registro</text>
-<text x="40" y="217" fill="#a5c8b8" font-size="15.5" font-weight="400">de cada árbol plantado, con datos oficiales.</text>
+<text x="40" y="131" fill="#f4fbf7" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" letter-spacing="-.5">regionerate</text>
+<text x="40" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16.8" font-weight="700"><tspan fill="#f4fbf7">Reforest </tspan><tspan fill="#7ee0aa">Nuevo León</tspan><tspan fill="#f4fbf7">, one tree at a time.</tspan></text>
+<text x="40" y="201" fill="#a5c8b8" font-size="15.5" font-weight="400">Native species by ecoregion and a record</text>
+<text x="40" y="223" fill="#a5c8b8" font-size="15.5" font-weight="400">of every tree planted, with official data.</text>
 <g>
-<rect x="40" y="250" width="84" height="32" rx="16" fill="#0f2a22" stroke="#245245" stroke-width="1.2"/>
-<circle cx="55" cy="266" r="3.2" fill="#2fce8c"/>
-<text x="64" y="270.8" fill="#e4f4ec" font-size="13.2" font-weight="600">Next.js</text>
-<rect x="132" y="250" width="88" height="32" rx="16" fill="#0f2a22" stroke="#245245" stroke-width="1.2"/>
-<circle cx="147" cy="266" r="3.2" fill="#2fce8c"/>
-<text x="156" y="270.8" fill="#e4f4ec" font-size="13.2" font-weight="600">Convex</text>
-<rect x="228" y="250" width="91" height="32" rx="16" fill="#0f2a22" stroke="#245245" stroke-width="1.2"/>
-<circle cx="243" cy="266" r="3.2" fill="#2fce8c"/>
-<text x="252" y="270.8" fill="#e4f4ec" font-size="13.2" font-weight="600">Three.js</text>
-<rect x="327" y="250" width="92" height="32" rx="16" fill="#0f2a22" stroke="#245245" stroke-width="1.2"/>
-<circle cx="342" cy="266" r="3.2" fill="#2fce8c"/>
-<text x="351" y="270.8" fill="#e4f4ec" font-size="13.2" font-weight="600">Tailwind</text>
+<rect x="40" y="260" width="84" height="32" rx="16" fill="#0f2a22" stroke="#245245" stroke-width="1.2"/>
+<circle cx="55" cy="276" r="3.2" fill="#2fce8c"/>
+<text x="64" y="280.8" fill="#e4f4ec" font-size="13.2" font-weight="600">Next.js</text>
+<rect x="132" y="260" width="88" height="32" rx="16" fill="#0f2a22" stroke="#245245" stroke-width="1.2"/>
+<circle cx="147" cy="276" r="3.2" fill="#2fce8c"/>
+<text x="156" y="280.8" fill="#e4f4ec" font-size="13.2" font-weight="600">Convex</text>
+<rect x="228" y="260" width="91" height="32" rx="16" fill="#0f2a22" stroke="#245245" stroke-width="1.2"/>
+<circle cx="243" cy="276" r="3.2" fill="#2fce8c"/>
+<text x="252" y="280.8" fill="#e4f4ec" font-size="13.2" font-weight="600">Three.js</text>
+<rect x="327" y="260" width="92" height="32" rx="16" fill="#0f2a22" stroke="#245245" stroke-width="1.2"/>
+<circle cx="342" cy="276" r="3.2" fill="#2fce8c"/>
+<text x="351" y="280.8" fill="#e4f4ec" font-size="13.2" font-weight="600">Tailwind</text>
 </g>
-<text x="40" y="331" fill="#5ce0a4" font-size="11.5" font-weight="700" letter-spacing="1.35">VER PROYECTO →</text>
-<circle cx="182.5931925" cy="327.4" r="1.8" fill="#8db3a3" opacity=".55"/>
-<text x="194.5931925" y="330.8" fill="#8db3a3" font-family="'Courier New', Courier, monospace" font-size="10.5" opacity=".9">github.com/deltahbc2/regionerate</text>
 </g>
 </svg>

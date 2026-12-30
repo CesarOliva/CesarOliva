@@ -13,7 +13,7 @@
   <a href="https://github.com/CesarOliva/glazed-copilot"><img src="assets/projects/glazed-copilot.svg" alt="glazed-copilot: retail copilot that forecasts demand, inventory, and margin in code and explains every decision, with 29.8% WAPE — FastAPI, React, DuckDB, Agent-Core." width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/CesarOliva/CompuLab"><img src="assets/projects/compulab.svg" alt="CompuLab by Codellege and Softtek: cinematic landing page for high-performance PC assembly and repair in six acts, with a 3D simulator and a PC built part by part — React, Three.js, GSAP, Tailwind." width="49%"></a>
+  <a href="https://github.com/CesarOliva/CompuLab"><img src="assets/projects/compulab.svg" alt="CompuLab: UX/UI cinematic landing page for high-performance PC assembly and repair in six acts, with a 3D simulator and a PC built part by part — React, Three.js, GSAP, Tailwind." width="49%"></a>
   <a href="https://github.com/CesarOliva/Oddity"><img src="assets/projects/oddity.svg" alt="Oddity: explore the Moon in 3D, the Apollo missions, and NASA-based lunar landing site evaluations — React, Three.js, Cesium, Python." width="49%"></a>
 </p>
 
