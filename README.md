@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" alt="César Oliva — Frontend, business tools, and practical software. Computer Systems Engineering student in Monterrey, Mexico. 3× Hackathon Winner and 2× Hackathon Podium." width="100%">
+<img src="assets/hero.svg" alt="César Oliva — Frontend, business tools, and practical software. cesaroliva.work@gmail.com · bycesaroliva.com" width="100%">
 
 <a href="https://bycesaroliva.com"><img src="assets/links.svg" alt="Portfolio, LinkedIn, and email contact links" width="100%"></a>
 
