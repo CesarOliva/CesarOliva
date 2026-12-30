@@ -20,18 +20,14 @@
 ## Certifications and badges
 
 <p align="center">
-  <img src="assets/badges/ai-fundamentals.svg" alt="AI Fundamentals: Foundations for Understanding AI — Cisco Networking Academy" width="32%">
-  <img src="assets/badges/enterprise-design-thinking.svg" alt="Enterprise Design Thinking Practitioner — IBM SkillsBuild" width="32%">
-  <img src="assets/badges/linux-unhatched.svg" alt="Linux Unhatched — NDG and Cisco Networking Academy" width="32%">
+  <img src="assets/badges/ai-fundamentals.png" alt="AI Fundamentals: Foundations for Understanding AI — Cisco Networking Academy and IBM SkillsBuild" width="30%">
+  <img src="assets/badges/make-agentic-ai-work-for-you.png" alt="Make Agentic AI Work for You — IBM SkillsBuild" width="30%">
+  <img src="assets/badges/enterprise-design-thinking.png" alt="Enterprise Design Thinking Practitioner — IBM SkillsBuild" width="30%">
 </p>
 
 ## Tech stack
 
-- **Languages:** HTML, CSS, JavaScript, TypeScript, Java, Python, Arduino
-- **Frontend:** React, Next.js
-- **Backend:** Node.js, Express, FastAPI, Supabase
-- **Databases:** MySQL, PostgreSQL, MongoDB
-- **Tools:** Git, GitHub, Linux, Figma, WordPress
+<img src="assets/tech-stack.svg" alt="Tech stack: Languages — HTML, CSS, JavaScript, TypeScript, Java, Python, Arduino; Frontend — React, Next.js; Backend — Node.js, Express, FastAPI, Supabase; Databases — MySQL, PostgreSQL, MongoDB; Tools — Git, GitHub, Linux, Figma, WordPress." width="100%">
 
 ## Achievements
 
