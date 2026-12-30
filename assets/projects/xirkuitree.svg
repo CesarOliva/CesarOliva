@@ -1,11 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="300" viewBox="0 0 700 300">
-<defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d31"/><stop offset="1" stop-color="#1b3049"/></linearGradient></defs>
-<rect x="1" y="1" width="698" height="298" rx="22" fill="url(#card)" stroke="#dce6ed" stroke-width="2"/>
-<rect x="0" y="0" width="8" height="300" rx="4" fill="#62d6c7"/>
-<text x="38" y="54" fill="#6bdfd0" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">ELECTRONICS LEARNING</text>
-<text x="38" y="112" fill="#f5f8fb" font-family="Arial,sans-serif" font-size="38" font-weight="700">Xirkuitree</text>
-<text x="40" y="162" fill="#c2cfdd" font-family="Arial,sans-serif" font-size="17">Visual electronics lessons and circuit design</text>
-<text x="40" y="186" fill="#c2cfdd" font-family="Arial,sans-serif" font-size="17">Build, connect and explore simulations</text>
-<rect x="38" y="226" width="120" height="34" rx="17" fill="#243d53"/><circle cx="57" cy="243" r="6" fill="#62d6c7"/><text x="72" y="248" fill="#dce7ef" font-family="Arial,sans-serif" font-size="14">TypeScript</text>
-<circle cx="590" cy="155" r="95" fill="#62d6c7" opacity=".06"/><g stroke="#66d9ca" stroke-width="4" fill="none"><path d="M516 92h38v40h46m-84 20h54v40h68m-122 18h35v30h44"/><circle cx="516" cy="92" r="7" fill="#b9eb85"/><circle cx="600" cy="132" r="7" fill="#b9eb85"/><circle cx="622" cy="192" r="7" fill="#b9eb85"/><circle cx="613" cy="240" r="7" fill="#b9eb85"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Xirkuitree: plataforma para aprender electrónica con protoboard, cables, simulaciones en vivo, componentes 2D y 3D y tutor local. Stack: Next.js, Three.js, avr8js y Ollama.">
+<defs>
+<clipPath id="cardClip"><rect x="1" y="1" width="718" height="358" rx="24"/></clipPath>
+<pattern id="xkGrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#7fa6d6" stroke-width="1" opacity="0.045"/></pattern>
+<linearGradient id="xkBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset=".55" stop-color="#0a1526"/><stop offset="1" stop-color="#0d1b30"/></linearGradient>
+<radialGradient id="xkGlow" cx=".5" cy=".5" r=".5"><stop stop-color="#ff7f3f" stop-opacity=".24"/><stop offset="1" stop-color="#ff7f3f" stop-opacity="0"/></radialGradient>
+<radialGradient id="xkGlow2" cx=".5" cy=".5" r=".5"><stop stop-color="#3b9dff" stop-opacity=".2"/><stop offset="1" stop-color="#3b9dff" stop-opacity="0"/></radialGradient>
+<linearGradient id="xkPlate" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fafc"/><stop offset="1" stop-color="#cfd9e3"/></linearGradient>
+<linearGradient id="xkTop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#94a3b4"/><stop offset="1" stop-color="#6c7b8c"/></linearGradient>
+<filter id="xkBlur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<g clip-path="url(#cardClip)">
+<rect x="0" y="0" width="720" height="360" fill="url(#xkBg)"/>
+<rect x="0" y="0" width="720" height="360" fill="url(#xkGrid)"/>
+<circle cx="594" cy="204" r="176" fill="url(#xkGlow)"/>
+<circle cx="484" cy="112" r="120" fill="url(#xkGlow2)"/>
+<g stroke="#22364f" stroke-width="1.4" fill="none" opacity=".8">
+  <path d="M436 86h44l12 12h34"/><path d="M436 318h38l14-14h30"/><path d="M692 86h-20l-10 10"/>
+</g>
+<g fill="#ff7f3f" opacity=".55"><circle cx="436" cy="86" r="2.4"/><circle cx="436" cy="318" r="2.4"/><circle cx="692" cy="86" r="2.4"/></g>
+
+<ellipse cx="580" cy="252" rx="140" ry="34" fill="#02060d" opacity=".6" filter="url(#xkBlur)"/>
+<g>
+  <polygon points="466.0,199.0 626.0,267.0 626.0,256.0 466.0,188.0" fill="url(#xkTop)"/>
+  <polygon points="626.0,267.0 688.0,229.0 688.0,218.0 626.0,256.0" fill="#4f5d6d"/>
+  <polygon points="528.0,150.0 688.0,218.0 626.0,256.0 466.0,188.0" fill="url(#xkPlate)" stroke="#dbe5ef" stroke-width="1"/>
+  <g fill="#14263b" opacity=".78"><circle cx="532.0" cy="157.5" r="1.35"/><circle cx="523.0" cy="163.0" r="1.35"/><circle cx="514.0" cy="168.5" r="1.35"/><circle cx="499.2" cy="177.6" r="1.35"/><circle cx="490.2" cy="183.2" r="1.35"/><circle cx="481.2" cy="188.7" r="1.35"/><circle cx="540.8" cy="161.2" r="1.35"/><circle cx="531.8" cy="166.8" r="1.35"/><circle cx="522.8" cy="172.3" r="1.35"/><circle cx="508.0" cy="181.4" r="1.35"/><circle cx="499.0" cy="186.9" r="1.35"/><circle cx="490.0" cy="192.4" r="1.35"/><circle cx="549.6" cy="165.0" r="1.35"/><circle cx="540.6" cy="170.5" r="1.35"/><circle cx="531.6" cy="176.0" r="1.35"/><circle cx="516.8" cy="185.1" r="1.35"/><circle cx="507.8" cy="190.6" r="1.35"/><circle cx="498.8" cy="196.1" r="1.35"/><circle cx="558.4" cy="168.7" r="1.35"/><circle cx="549.4" cy="174.2" r="1.35"/><circle cx="540.4" cy="179.7" r="1.35"/><circle cx="525.6" cy="188.9" r="1.35"/><circle cx="516.6" cy="194.4" r="1.35"/><circle cx="507.6" cy="199.9" r="1.35"/><circle cx="567.2" cy="172.5" r="1.35"/><circle cx="558.2" cy="178.0" r="1.35"/><circle cx="549.2" cy="183.5" r="1.35"/><circle cx="534.4" cy="192.6" r="1.35"/><circle cx="525.4" cy="198.1" r="1.35"/><circle cx="516.4" cy="203.6" r="1.35"/><circle cx="576.0" cy="176.2" r="1.35"/><circle cx="567.0" cy="181.7" r="1.35"/><circle cx="558.0" cy="187.2" r="1.35"/><circle cx="543.2" cy="196.3" r="1.35"/><circle cx="534.2" cy="201.8" r="1.35"/><circle cx="525.2" cy="207.4" r="1.35"/><circle cx="584.8" cy="179.9" r="1.35"/><circle cx="575.8" cy="185.5" r="1.35"/><circle cx="566.8" cy="191.0" r="1.35"/><circle cx="552.0" cy="200.1" r="1.35"/><circle cx="543.0" cy="205.6" r="1.35"/><circle cx="534.0" cy="211.1" r="1.35"/><circle cx="593.6" cy="183.7" r="1.35"/><circle cx="584.6" cy="189.2" r="1.35"/><circle cx="575.6" cy="194.7" r="1.35"/><circle cx="560.8" cy="203.8" r="1.35"/><circle cx="551.8" cy="209.3" r="1.35"/><circle cx="542.8" cy="214.8" r="1.35"/><circle cx="602.4" cy="187.4" r="1.35"/><circle cx="593.4" cy="192.9" r="1.35"/><circle cx="584.4" cy="198.4" r="1.35"/><circle cx="569.6" cy="207.6" r="1.35"/><circle cx="560.6" cy="213.1" r="1.35"/><circle cx="551.6" cy="218.6" r="1.35"/><circle cx="611.2" cy="191.2" r="1.35"/><circle cx="602.2" cy="196.7" r="1.35"/><circle cx="593.2" cy="202.2" r="1.35"/><circle cx="578.4" cy="211.3" r="1.35"/><circle cx="569.4" cy="216.8" r="1.35"/><circle cx="560.4" cy="222.3" r="1.35"/><circle cx="620.0" cy="194.9" r="1.35"/><circle cx="611.0" cy="200.4" r="1.35"/><circle cx="602.0" cy="205.9" r="1.35"/><circle cx="587.2" cy="215.0" r="1.35"/><circle cx="578.2" cy="220.6" r="1.35"/><circle cx="569.2" cy="226.1" r="1.35"/><circle cx="628.8" cy="198.6" r="1.35"/><circle cx="619.8" cy="204.2" r="1.35"/><circle cx="610.8" cy="209.7" r="1.35"/><circle cx="596.0" cy="218.8" r="1.35"/><circle cx="587.0" cy="224.3" r="1.35"/><circle cx="578.0" cy="229.8" r="1.35"/><circle cx="637.6" cy="202.4" r="1.35"/><circle cx="628.6" cy="207.9" r="1.35"/><circle cx="619.6" cy="213.4" r="1.35"/><circle cx="604.8" cy="222.5" r="1.35"/><circle cx="595.8" cy="228.0" r="1.35"/><circle cx="586.8" cy="233.5" r="1.35"/><circle cx="646.4" cy="206.1" r="1.35"/><circle cx="637.4" cy="211.6" r="1.35"/><circle cx="628.4" cy="217.1" r="1.35"/><circle cx="613.6" cy="226.3" r="1.35"/><circle cx="604.6" cy="231.8" r="1.35"/><circle cx="595.6" cy="237.3" r="1.35"/><circle cx="655.2" cy="209.9" r="1.35"/><circle cx="646.2" cy="215.4" r="1.35"/><circle cx="637.2" cy="220.9" r="1.35"/><circle cx="622.4" cy="230.0" r="1.35"/><circle cx="613.4" cy="235.5" r="1.35"/><circle cx="604.4" cy="241.0" r="1.35"/><circle cx="664.0" cy="213.6" r="1.35"/><circle cx="655.0" cy="219.1" r="1.35"/><circle cx="646.0" cy="224.6" r="1.35"/><circle cx="631.2" cy="233.7" r="1.35"/><circle cx="622.2" cy="239.3" r="1.35"/><circle cx="613.2" cy="244.8" r="1.35"/><circle cx="672.8" cy="217.3" r="1.35"/><circle cx="663.8" cy="222.8" r="1.35"/><circle cx="654.8" cy="228.4" r="1.35"/><circle cx="640.0" cy="237.5" r="1.35"/><circle cx="631.0" cy="243.0" r="1.35"/><circle cx="622.0" cy="248.5" r="1.35"/></g>
+  <line x1="533.7" y1="203.3" x2="552.3" y2="211.2" stroke="#d9c8aa" stroke-width="6.2" stroke-linecap="round"/><line x1="541.0" y1="203.8" x2="536.1" y2="206.8" stroke="#d94f43" stroke-width="2"/><line x1="545.5" y1="205.7" x2="540.5" y2="208.7" stroke="#e2b64d" stroke-width="2"/><line x1="550.0" y1="207.6" x2="545.0" y2="210.6" stroke="#3f8fd6" stroke-width="2"/>
+  <line x1="620.9" y1="203.0" x2="639.5" y2="210.9" stroke="#d9c8aa" stroke-width="6.2" stroke-linecap="round"/><line x1="628.2" y1="203.5" x2="623.2" y2="206.6" stroke="#d94f43" stroke-width="2"/><line x1="632.7" y1="205.4" x2="627.7" y2="208.5" stroke="#e2b64d" stroke-width="2"/><line x1="637.1" y1="207.3" x2="632.2" y2="210.4" stroke="#3f8fd6" stroke-width="2"/>
+  <g>
+    <circle cx="540.6" cy="168.9" r="9" fill="#ff5a45" opacity=".22"/>
+    <circle cx="540.6" cy="168.9" r="4.1" fill="#ff6a4f" stroke="#ffd4c8" stroke-width=".9"/>
+    <circle cx="619.8" cy="239.9" r="4.8" fill="#2f6fe0" stroke="#9cc0ff" stroke-width="1.1"/>
+    <ellipse cx="618.3" cy="238.3" rx="1.7" ry="1.1" fill="#c7dcff" opacity=".7"/>
+    <circle cx="663.8" cy="221.2" r="3.1" fill="#e9b45a" stroke="#fff1cf" stroke-width=".8"/>
+  </g>
+  <polygon points="616.9,228.3 633.1,218.5 537.1,177.7 520.9,187.5" fill="#0b1524" stroke="#334963" stroke-width="1.2"/>
+  <g stroke="#b7c3d0" stroke-width="2" stroke-linecap="round"><line x1="526.5" y1="189.9" x2="521.6" y2="193.0"/><line x1="542.7" y1="180.0" x2="547.6" y2="177.0"/><line x1="534.7" y1="193.4" x2="529.7" y2="196.4"/><line x1="550.8" y1="183.5" x2="555.8" y2="180.5"/><line x1="542.9" y1="196.9" x2="537.9" y2="199.9"/><line x1="559.0" y1="187.0" x2="563.9" y2="183.9"/><line x1="551.0" y1="200.3" x2="546.1" y2="203.4"/><line x1="567.1" y1="190.4" x2="572.1" y2="187.4"/><line x1="559.2" y1="203.8" x2="554.2" y2="206.8"/><line x1="575.3" y1="193.9" x2="580.3" y2="190.9"/><line x1="567.3" y1="207.3" x2="562.4" y2="210.3"/><line x1="583.5" y1="197.4" x2="588.4" y2="194.3"/><line x1="575.5" y1="210.7" x2="570.5" y2="213.8"/><line x1="591.6" y1="200.8" x2="596.6" y2="197.8"/><line x1="583.7" y1="214.2" x2="578.7" y2="217.2"/><line x1="599.8" y1="204.3" x2="604.7" y2="201.3"/><line x1="591.8" y1="217.7" x2="586.9" y2="220.7"/><line x1="607.9" y1="207.8" x2="612.9" y2="204.7"/><line x1="600.0" y1="221.1" x2="595.0" y2="224.2"/><line x1="616.1" y1="211.3" x2="621.1" y2="208.2"/><line x1="608.1" y1="224.6" x2="603.2" y2="227.6"/><line x1="624.3" y1="214.7" x2="629.2" y2="211.7"/></g>
+  <circle cx="548" cy="193" r="3.4" fill="#1c2f47"/>
+  <circle cx="548" cy="193" r="1.4" fill="#ff7f3f"/>
+</g>
+<g><path d="M531.5 165 C525 108 591 106 595 192" transform="translate(0 3.2)" stroke="#000" stroke-opacity=".4" stroke-width="4.4" stroke-linecap="round" fill="none"/>
+<path d="M521 198 C511 126 582 128 572 219" transform="translate(0 3.2)" stroke="#000" stroke-opacity=".4" stroke-width="4.4" stroke-linecap="round" fill="none"/>
+<path d="M550 210 C548 168 608 177 604 233" transform="translate(0 3.2)" stroke="#000" stroke-opacity=".4" stroke-width="4.4" stroke-linecap="round" fill="none"/>
+<path d="M614 200 C614 158 666 166 659 219" transform="translate(0 3.2)" stroke="#000" stroke-opacity=".4" stroke-width="4.4" stroke-linecap="round" fill="none"/>
+<path d="M591 228 C592 195 640 207 629.5 244" transform="translate(0 3.2)" stroke="#000" stroke-opacity=".4" stroke-width="4.4" stroke-linecap="round" fill="none"/></g>
+<g><path d="M531.5 165 C525 108 591 106 595 192" stroke="#ff5a4d" stroke-width="3.1" stroke-linecap="round" fill="none"/>
+<path d="M521 198 C511 126 582 128 572 219" stroke="#3b9dff" stroke-width="3.1" stroke-linecap="round" fill="none"/>
+<path d="M550 210 C548 168 608 177 604 233" stroke="#ffd166" stroke-width="3.1" stroke-linecap="round" fill="none"/>
+<path d="M614 200 C614 158 666 166 659 219" stroke="#4ad6a4" stroke-width="3.1" stroke-linecap="round" fill="none"/>
+<path d="M591 228 C592 195 640 207 629.5 244" stroke="#7aa7ff" stroke-width="3.1" stroke-linecap="round" fill="none"/></g>
+<g fill="none" stroke="#ff7f3f" stroke-width="1.5">
+  <circle cx="474" cy="108" r="5.5"/><circle cx="686" cy="300" r="5.5"/>
+</g>
+<g fill="#ff7f3f"><circle cx="474" cy="108" r="1.6"/><circle cx="686" cy="300" r="1.6"/></g>
+
+</g>
+<rect x="1.25" y="1.25" width="717.5" height="357.5" rx="23.7" fill="none" stroke="#2b3f58" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="40" y="33" width="36" height="28" rx="9" fill="#ff7f3f"/>
+<text x="58" y="52" text-anchor="middle" font-size="13.5" font-weight="700" fill="#08101d" letter-spacing=".4">01</text>
+<text x="88" y="51.5" fill="#ff9a63" font-size="12.3" font-weight="700" letter-spacing="2">ELECTRÓNICA INTERACTIVA</text>
+<g>
+    <rect x="513" y="33" width="167" height="28" rx="14" fill="rgba(255,127,63,.10)" stroke="rgba(255,127,63,.5)" stroke-width="1.2"/>
+    <circle cx="529" cy="47" r="3.2" fill="#ff7f3f"/>
+    <text x="539" y="51.2" fill="#ffd2bd" font-size="11" font-weight="700" letter-spacing="1.15">15 COMPONENTES</text>
+  </g>
+<text x="40" y="125" fill="#f6f9fd" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" letter-spacing="-.5">Xirkuitree</text>
+<text x="40" y="161" font-family="Arial, Helvetica, sans-serif" font-size="18.2" font-weight="700"><tspan fill="#f6f9fd">Arma, simula y </tspan><tspan fill="#ff8a4c">entiende</tspan><tspan fill="#f6f9fd"> tus circuitos.</tspan></text>
+<text x="40" y="195" fill="#a9b9cc" font-size="15.5" font-weight="400">Protoboard, cables y simulaciones en vivo.</text>
+<text x="40" y="217" fill="#a9b9cc" font-size="15.5" font-weight="400">Componentes 2D/3D, 48 fallos y tutor local.</text>
+<g>
+<rect x="40" y="250" width="84" height="32" rx="16" fill="#0f1c2e" stroke="#263b54" stroke-width="1.2"/>
+<circle cx="55" cy="266" r="3.2" fill="#ff7f3f"/>
+<text x="64" y="270.8" fill="#e7eef6" font-size="13.2" font-weight="600">Next.js</text>
+<rect x="132" y="250" width="91" height="32" rx="16" fill="#0f1c2e" stroke="#263b54" stroke-width="1.2"/>
+<circle cx="147" cy="266" r="3.2" fill="#ff7f3f"/>
+<text x="156" y="270.8" fill="#e7eef6" font-size="13.2" font-weight="600">Three.js</text>
+<rect x="231" y="250" width="78" height="32" rx="16" fill="#0f1c2e" stroke="#263b54" stroke-width="1.2"/>
+<circle cx="246" cy="266" r="3.2" fill="#ff7f3f"/>
+<text x="255" y="270.8" fill="#e7eef6" font-size="13.2" font-weight="600">avr8js</text>
+<rect x="317" y="250" width="85" height="32" rx="16" fill="#0f1c2e" stroke="#263b54" stroke-width="1.2"/>
+<circle cx="332" cy="266" r="3.2" fill="#ff7f3f"/>
+<text x="341" y="270.8" fill="#e7eef6" font-size="13.2" font-weight="600">Ollama</text>
+</g>
+<text x="40" y="331" fill="#ff8a4c" font-size="11.5" font-weight="700" letter-spacing="1.35">VER PROYECTO →</text>
+<circle cx="182.5931925" cy="327.4" r="1.8" fill="#8fa2b8" opacity=".55"/>
+<text x="194.5931925" y="330.8" fill="#8fa2b8" font-family="'Courier New', Courier, monospace" font-size="10.5" opacity=".9">github.com/CesarOliva/Xirkuitree</text>
+</g>
 </svg>

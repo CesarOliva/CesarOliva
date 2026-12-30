@@ -1,11 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="300" viewBox="0 0 700 300">
-<defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d31"/><stop offset="1" stop-color="#1b3049"/></linearGradient></defs>
-<rect x="1" y="1" width="698" height="298" rx="22" fill="url(#card)" stroke="#dce6ed" stroke-width="2"/>
-<rect x="0" y="0" width="8" height="300" rx="4" fill="#62d6c7"/>
-<text x="38" y="54" fill="#6bdfd0" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">APOLLO MISSIONS</text>
-<text x="38" y="112" fill="#f5f8fb" font-family="Arial,sans-serif" font-size="38" font-weight="700">Oddity</text>
-<text x="40" y="162" fill="#c2cfdd" font-family="Arial,sans-serif" font-size="17">Explore the Apollo missions</text>
-<text x="40" y="186" fill="#c2cfdd" font-family="Arial,sans-serif" font-size="17">Evaluate potential lunar landing sites</text>
-<rect x="38" y="226" width="120" height="34" rx="17" fill="#243d53"/><circle cx="57" cy="243" r="6" fill="#62d6c7"/><text x="72" y="248" fill="#dce7ef" font-family="Arial,sans-serif" font-size="14">HTML</text>
-<circle cx="590" cy="155" r="95" fill="#62d6c7" opacity=".06"/><g fill="none" stroke="#66d9ca" stroke-width="4"><path d="M616 91c-59 9-82 82-42 126 28 30 75 29 102 0-58 10-99-50-73-99 4-10 8-18 13-27Z"/><path d="m523 216 40-18 34 17 28-23 48 17"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Oddity: explorador de la Luna en 3D con las misiones Apolo y evaluación de sitios de alunizaje con datos de la NASA. Stack: React, Three.js, Cesium y Python.">
+<defs>
+<clipPath id="cardClip"><rect x="1" y="1" width="718" height="358" rx="24"/></clipPath>
+<pattern id="odGrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#7df0b0" stroke-width="1" opacity="0.045"/></pattern>
+<linearGradient id="odBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#04100a"/><stop offset=".55" stop-color="#07160f"/><stop offset="1" stop-color="#0a2117"/></linearGradient>
+<radialGradient id="odGlow" cx=".5" cy=".5" r=".5"><stop stop-color="#0fd67a" stop-opacity=".22"/><stop offset="1" stop-color="#0fd67a" stop-opacity="0"/></radialGradient>
+<radialGradient id="odMoon" cx=".36" cy=".3" r=".85"><stop stop-color="#f3f6ee"/><stop offset=".45" stop-color="#c9d3c3"/><stop offset=".78" stop-color="#778577"/><stop offset="1" stop-color="#26352b"/></radialGradient>
+<radialGradient id="odTerm" cx=".18" cy=".16" r=".95"><stop stop-color="#000" stop-opacity="0"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset=".82" stop-color="#02100a" stop-opacity=".55"/><stop offset="1" stop-color="#020b07" stop-opacity=".92"/></radialGradient>
+<linearGradient id="odTower" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9c6b7"/><stop offset="1" stop-color="#4e5c50"/></linearGradient>
+<filter id="odBlur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<g clip-path="url(#cardClip)">
+<rect width="720" height="360" fill="url(#odBg)"/>
+<rect width="720" height="360" fill="url(#odGrid)"/>
+<circle cx="590" cy="210" r="180" fill="url(#odGlow)"/>
+<g fill="#d9ffe9">
+  <circle cx="458" cy="64" r="1.4" opacity=".8"/><circle cx="486" cy="42" r="1" opacity=".6"/><circle cx="676" cy="58" r="1.5" opacity=".8"/>
+  <circle cx="690" cy="112" r="1" opacity=".5"/><circle cx="540" cy="46" r="1.1" opacity=".7"/><circle cx="654" cy="36" r="1" opacity=".6"/>
+  <circle cx="448" cy="128" r="1.1" opacity=".5"/><circle cx="672" cy="304" r="1.2" opacity=".6"/><circle cx="494" cy="316" r="1" opacity=".5"/>
+</g>
+<g stroke="#9fe8c2" stroke-width="1" opacity=".55"><path d="M466 38v8M462 42h8M686 286v7M682.5 289.5h7"/></g>
+<g fill="none" stroke="#1c4a35" stroke-width="1" opacity=".65"><path d="M430 96h28l10-10h16"/><path d="M444 296h22l12 12"/></g>
+
+<g transform="rotate(-19 588 182)">
+  <ellipse cx="588" cy="182" rx="138" ry="62" fill="none" stroke="#1e5e42" stroke-width="1.2" stroke-dasharray="2 6"/>
+  <ellipse cx="588" cy="182" rx="112" ry="48" fill="none" stroke="#2a7a56" stroke-width="1" opacity=".65"/>
+</g>
+<circle cx="600" cy="222" r="92" fill="#02100a" opacity=".55" filter="url(#odBlur)"/>
+<g>
+  <circle cx="600" cy="214" r="82" fill="url(#odMoon)"/>
+  <g><g><circle cx="578" cy="178" r="15" fill="#5d6b5c" opacity=".7"/><path d="M565.25 180.7 A15 15 0 0 0 588.5 170.5" fill="none" stroke="#e7eee2" stroke-width="2.4" opacity=".55"/><path d="M566 174.25 A15 15 0 0 1 586.25 167.8" fill="none" stroke="#1e2c22" stroke-width="1.7999999999999998" opacity=".45"/></g><g><circle cx="622" cy="206" r="21" fill="#4d5c4e" opacity=".7"/><path d="M604.15 209.78 A21 21 0 0 0 636.7 195.5" fill="none" stroke="#e7eee2" stroke-width="3.36" opacity=".55"/><path d="M605.2 200.75 A21 21 0 0 1 633.55 191.72" fill="none" stroke="#1e2c22" stroke-width="2.52" opacity=".45"/></g><g><circle cx="593" cy="244" r="12" fill="#647264" opacity=".7"/><path d="M582.8 246.16 A12 12 0 0 0 601.4 238" fill="none" stroke="#e7eee2" stroke-width="1.92" opacity=".55"/><path d="M583.4 241 A12 12 0 0 1 599.6 235.84" fill="none" stroke="#1e2c22" stroke-width="1.44" opacity=".45"/></g><g><circle cx="650" cy="258" r="10" fill="#5a685a" opacity=".7"/><path d="M641.5 259.8 A10 10 0 0 0 657 253" fill="none" stroke="#e7eee2" stroke-width="1.6" opacity=".55"/><path d="M642 255.5 A10 10 0 0 1 655.5 251.2" fill="none" stroke="#1e2c22" stroke-width="1.2" opacity=".45"/></g><g><circle cx="548" cy="226" r="8" fill="#6e7c6e" opacity=".7"/><path d="M541.2 227.44 A8 8 0 0 0 553.6 222" fill="none" stroke="#e7eee2" stroke-width="1.28" opacity=".55"/><path d="M541.6 224 A8 8 0 0 1 552.4 220.56" fill="none" stroke="#1e2c22" stroke-width="0.96" opacity=".45"/></g><g><circle cx="636" cy="166" r="7" fill="#6a786a" opacity=".7"/><path d="M630.05 167.26 A7 7 0 0 0 640.9 162.5" fill="none" stroke="#e7eee2" stroke-width="1.12" opacity=".55"/><path d="M630.4 164.25 A7 7 0 0 1 639.85 161.24" fill="none" stroke="#1e2c22" stroke-width="0.84" opacity=".45"/></g><g><circle cx="566" cy="272" r="6" fill="#5f6d5f" opacity=".7"/><path d="M560.9 273.08 A6 6 0 0 0 570.2 269" fill="none" stroke="#e7eee2" stroke-width="1" opacity=".55"/><path d="M561.2 270.5 A6 6 0 0 1 569.3 267.92" fill="none" stroke="#1e2c22" stroke-width="0.8" opacity=".45"/></g><g><circle cx="606" cy="152" r="6" fill="#7d8a7c" opacity=".7"/><path d="M600.9 153.08 A6 6 0 0 0 610.2 149" fill="none" stroke="#e7eee2" stroke-width="1" opacity=".55"/><path d="M601.2 150.5 A6 6 0 0 1 609.3 147.92" fill="none" stroke="#1e2c22" stroke-width="0.8" opacity=".45"/></g><g><circle cx="664" cy="212" r="6" fill="#738172" opacity=".7"/><path d="M658.9 213.08 A6 6 0 0 0 668.2 209" fill="none" stroke="#e7eee2" stroke-width="1" opacity=".55"/><path d="M659.2 210.5 A6 6 0 0 1 667.3 207.92" fill="none" stroke="#1e2c22" stroke-width="0.8" opacity=".45"/></g></g>
+  <circle cx="600" cy="214" r="82" fill="url(#odTerm)"/>
+  <circle cx="600" cy="214" r="82" fill="none" stroke="#d8ffe8" stroke-width="1.1" opacity=".35"/>
+  <path d="M534 168 A82 82 0 0 1 648 152" fill="none" stroke="#f6fff8" stroke-width="1.5" opacity=".55" stroke-linecap="round"/>
+</g>
+<g transform="translate(452,92)">
+  <circle cx="0" cy="0" r="13" fill="#0b2a1d" stroke="#2c6e52" stroke-width="1"/>
+  <path d="M-6 2 0-7 6 2H2v4h-4V2Z" fill="#5fe39f"/>
+</g>
+<g transform="translate(494,286)">
+  <path d="M0 0 L30-8" stroke="#3fe394" stroke-width="1.2"/>
+  <circle cx="0" cy="0" r="3.2" fill="#3fe394"/>
+  <circle cx="0" cy="0" r="8" fill="none" stroke="#3fe394" stroke-width="1" opacity=".65"/>
+  <rect x="26" y="-23" width="148" height="30" rx="9" fill="#081c13" stroke="#275c45" stroke-width="1.1"/>
+  <text x="36" y="-11" font-family="'Courier New', Courier, monospace" font-size="7.2" font-weight="700" letter-spacing="1" fill="#5fe39f">SITIO DE ALUNIZAJE</text>
+  <text x="36" y="-1" font-family="'Courier New', Courier, monospace" font-size="8.8" fill="#e7f7ee">0.67°N · 23.47°E</text>
+</g>
+<g transform="translate(646,118) rotate(24)">
+  <rect x="-13" y="-4" width="26" height="8" rx="2" fill="#cfdad0" stroke="#8fa191" stroke-width=".8"/>
+  <path d="M-8 4 0 14 8 4" fill="none" stroke="#e9f5eb" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M-6 6v10M6 6v10" stroke="#e9f5eb" stroke-width="1"/>
+  <path d="M-12 3h24" stroke="#3fe394" stroke-width="1.3"/>
+  <circle cx="0" cy="-1" r="2.6" fill="#07160f"/>
+</g>
+<g transform="translate(692,74) rotate(32)">
+  <ellipse cx="0" cy="0" rx="15" ry="4.6" fill="#0c2b1e" stroke="#2c6e52" stroke-width=".9"/>
+  <path d="M-15 0h30M0-4.6v9.2" stroke="#3b8a66" stroke-width=".8"/>
+  <circle cx="0" cy="0" r="2.2" fill="#facc15"/>
+</g>
+<text x="674" y="300" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="8" letter-spacing="1.3" fill="#6fa88b">APOLO · 1969—1972</text>
+</g>
+<rect x="1.25" y="1.25" width="717.5" height="357.5" rx="23.7" fill="none" stroke="#1d4a35" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="40" y="33" width="36" height="28" rx="9" fill="#12c974"/>
+<text x="58" y="52" text-anchor="middle" font-size="13.5" font-weight="700" fill="#03130b" letter-spacing=".4">06</text>
+<text x="88" y="51.5" fill="#5fe39f" font-size="12.3" font-weight="700" letter-spacing="2">EXPLORACIÓN LUNAR · APOLO</text>
+<g>
+    <rect x="508" y="33" width="172" height="28" rx="14" fill="rgba(18,201,116,.11)" stroke="rgba(95,227,159,.5)" stroke-width="1.2"/>
+    <circle cx="524" cy="47" r="3.2" fill="#34e08e"/>
+    <text x="534" y="51.2" fill="#c9f7dd" font-size="11" font-weight="700" letter-spacing="1.15">6 MISIONES APOLO</text>
+  </g>
+<text x="40" y="125" fill="#f6fbf7" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" letter-spacing="-.5">Oddity</text>
+<text x="40" y="161" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700"><tspan fill="#f6fbf7">One small step. </tspan><tspan fill="#3fe394">A world to discover.</tspan></text>
+<text x="40" y="195" fill="#a5c7b3" font-size="15.5" font-weight="400">Explora la Luna en 3D, las misiones Apolo</text>
+<text x="40" y="217" fill="#a5c7b3" font-size="15.5" font-weight="400">y evalúa sitios de aterrizaje con datos de NASA.</text>
+<g>
+<rect x="40" y="250" width="78" height="32" rx="16" fill="#0c2218" stroke="#1f4b37" stroke-width="1.2"/>
+<circle cx="55" cy="266" r="3.2" fill="#22d483"/>
+<text x="64" y="270.8" fill="#e7f7ee" font-size="13.2" font-weight="600">React</text>
+<rect x="126" y="250" width="91" height="32" rx="16" fill="#0c2218" stroke="#1f4b37" stroke-width="1.2"/>
+<circle cx="141" cy="266" r="3.2" fill="#22d483"/>
+<text x="150" y="270.8" fill="#e7f7ee" font-size="13.2" font-weight="600">Three.js</text>
+<rect x="225" y="250" width="88" height="32" rx="16" fill="#0c2218" stroke="#1f4b37" stroke-width="1.2"/>
+<circle cx="240" cy="266" r="3.2" fill="#22d483"/>
+<text x="249" y="270.8" fill="#e7f7ee" font-size="13.2" font-weight="600">Cesium</text>
+<rect x="321" y="250" width="84" height="32" rx="16" fill="#0c2218" stroke="#1f4b37" stroke-width="1.2"/>
+<circle cx="336" cy="266" r="3.2" fill="#22d483"/>
+<text x="345" y="270.8" fill="#e7f7ee" font-size="13.2" font-weight="600">Python</text>
+</g>
+<text x="40" y="331" fill="#3fe394" font-size="11.5" font-weight="700" letter-spacing="1.35">VER PROYECTO →</text>
+<circle cx="182.5931925" cy="327.4" r="1.8" fill="#86ab97" opacity=".55"/>
+<text x="194.5931925" y="330.8" fill="#86ab97" font-family="'Courier New', Courier, monospace" font-size="10.5" opacity=".9">github.com/CesarOliva/Oddity</text>
+</g>
 </svg>

@@ -5,16 +5,16 @@
 ## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/CesarOliva/Xirkuitree"><img src="assets/projects/xirkuitree.svg" alt="Xirkuitree: visual electronics lessons, circuit building, and interactive simulations" width="49%"></a>
-  <a href="https://github.com/deltahbc2/regionerate"><img src="assets/projects/regionerate.svg" alt="regionerate: explore native Nuevo León species and support reforestation with official data" width="49%"></a>
+  <a href="https://github.com/CesarOliva/Xirkuitree"><img src="assets/projects/xirkuitree.svg" alt="Xirkuitree: build, simulate, and understand circuits with an interactive breadboard, 2D and 3D components, 48 guided faults, and a local tutor — Next.js, Three.js, avr8js, Ollama." width="49%"></a>
+  <a href="https://github.com/deltahbc2/regionerate"><img src="assets/projects/regionerate.svg" alt="regionerate: reforest Nuevo León one tree at a time, with native species by ecoregion and official planting records across 51 municipalities — Next.js, Convex, Three.js, Tailwind." width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/CesarOliva/Cauce"><img src="assets/projects/cauce.svg" alt="Cauce: editable workshop plans, diagnostics, and 3D redesign proposals" width="49%"></a>
-  <a href="https://github.com/CesarOliva/glazed-copilot"><img src="assets/projects/glazed-copilot.svg" alt="glazed-copilot: retail copilot built with FastAPI, React PWA, and agent tools" width="49%"></a>
+  <a href="https://github.com/CesarOliva/Cauce"><img src="assets/projects/cauce.svg" alt="Cauce: get your workshop in order with editable plans from process history, diagnostics, and 3D redesigns that cut travel distance by 37% — React, Three.js, FastAPI, Ollama." width="49%"></a>
+  <a href="https://github.com/CesarOliva/glazed-copilot"><img src="assets/projects/glazed-copilot.svg" alt="glazed-copilot: retail copilot that forecasts demand, inventory, and margin in code and explains every decision, with 29.8% WAPE — FastAPI, React, DuckDB, Agent-Core." width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/CesarOliva/CompuLab"><img src="assets/projects/compulab.svg" alt="CompuLab: interactive landing page for high-performance PC assembly and repair" width="49%"></a>
-  <a href="https://github.com/CesarOliva/Oddity"><img src="assets/projects/oddity.svg" alt="Oddity: explore Apollo missions and evaluate potential lunar landing sites" width="49%"></a>
+  <a href="https://github.com/CesarOliva/CompuLab"><img src="assets/projects/compulab.svg" alt="CompuLab by Codellege and Softtek: cinematic landing page for high-performance PC assembly and repair in six acts, with a 3D simulator and a PC built part by part — React, Three.js, GSAP, Tailwind." width="49%"></a>
+  <a href="https://github.com/CesarOliva/Oddity"><img src="assets/projects/oddity.svg" alt="Oddity: explore the Moon in 3D, the Apollo missions, and NASA-based lunar landing site evaluations — React, Three.js, Cesium, Python." width="49%"></a>
 </p>
 
 ## Certifications and badges
