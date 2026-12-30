@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" alt="Cesar Oliva, frontend-focused web developer in Monterrey, Mexico. Business tools, practical software, and web development." width="100%">
+<img src="assets/hero.svg" alt="César Oliva — Frontend, business tools, and practical software. Computer Systems Engineering student in Monterrey, Mexico. 3× Hackathon Winner and 2× Hackathon Podium." width="100%">
 
 <a href="https://bycesaroliva.com"><img src="assets/links.svg" alt="Portfolio, LinkedIn, and email contact links" width="100%"></a>
 
@@ -20,9 +20,9 @@
 ## Certifications and badges
 
 <p align="center">
-  <img src="assets/badges/ai-fundamentals.png" alt="AI Fundamentals: Foundations for Understanding AI — Cisco Networking Academy and IBM SkillsBuild" width="30%">
-  <img src="assets/badges/make-agentic-ai-work-for-you.png" alt="Make Agentic AI Work for You — IBM SkillsBuild" width="30%">
-  <img src="assets/badges/enterprise-design-thinking.png" alt="Enterprise Design Thinking Practitioner — IBM SkillsBuild" width="30%">
+  <img src="assets/badges/ai-fundamentals.png" alt="AI Fundamentals: Foundations for Understanding AI — IBM SkillsBuild" width="15%">
+  <img src="assets/badges/make-agentic-ai-work-for-you.png" alt="Make Agentic AI Work for You — IBM SkillsBuild" width="15%">
+  <img src="assets/badges/enterprise-design-thinking.png" alt="Enterprise Design Thinking Practitioner — IBM SkillsBuild" width="15%">
 </p>
 
 ## Tech stack
