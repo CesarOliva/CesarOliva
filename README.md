@@ -29,17 +29,22 @@
   <img src="assets/tech-stack/languages.svg" alt="Languages: HTML, CSS, JavaScript, TypeScript, Java, Python, Arduino." width="100%">
 </p>
 <p align="center">
-  <img src="assets/tech-stack/frontend.svg" alt="Frontend: React, Next.js." width="49%">
+  <img src="assets/tech-stack/frontend.svg" alt="Frontend: React, Next.js, Tailwind." width="49%">
   <img src="assets/tech-stack/backend.svg" alt="Backend: Node.js, Express, FastAPI, Supabase." width="49%">
 </p>
 <p align="center">
   <img src="assets/tech-stack/databases.svg" alt="Databases: MySQL, PostgreSQL, MongoDB." width="49%">
-  <img src="assets/tech-stack/tools.svg" alt="Tools: Git, GitHub, Linux, Figma, WordPress." width="49%">
+  <img src="assets/tech-stack/tools.svg" alt="Tools: Git, Docker, Linux, Figma, WordPress." width="49%">
 </p>
 
 ## Achievements
 
-<img src="assets/achievements.svg" alt="Achievements: 3× Hackathon Winner and 2× Hackathon Podium. I build web applications and business tools that help people manage their work effectively. Computer Systems Engineering student based in Monterrey, Mexico." width="100%">
+| Achievement | Count |
+| --- | :---: |
+| Hackathon Winner | **3×** |
+| Hackathon Podium | **2×** |
+
+I build web applications and business tools that help people manage their work more effectively. I’m a Computer Systems Engineering student based in Monterrey, Mexico, and I enjoy working on software architecture and practical interfaces.
 
 ## Contact
 
