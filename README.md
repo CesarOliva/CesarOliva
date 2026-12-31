@@ -1,7 +1,5 @@
 <img src="assets/hero.svg" alt="César Oliva — Frontend, business tools, and practical software. cesaroliva.work@gmail.com · bycesaroliva.com" width="100%">
 
-<a href="https://bycesaroliva.com"><img src="assets/links.svg" alt="Portfolio, LinkedIn, and email contact links" width="100%"></a>
-
 ## Featured Projects
 
 <p align="center">
@@ -27,7 +25,17 @@
 
 ## Tech stack
 
-<img src="assets/tech-stack.svg" alt="Tech stack: Languages — HTML, CSS, JavaScript, TypeScript, Java, Python, Arduino; Frontend — React, Next.js; Backend — Node.js, Express, FastAPI, Supabase; Databases — MySQL, PostgreSQL, MongoDB; Tools — Git, GitHub, Linux, Figma, WordPress." width="100%">
+<p align="center">
+  <img src="assets/tech-stack/languages.svg" alt="Languages: HTML, CSS, JavaScript, TypeScript, Java, Python, Arduino." width="100%">
+</p>
+<p align="center">
+  <img src="assets/tech-stack/frontend.svg" alt="Frontend: React, Next.js." width="49%">
+  <img src="assets/tech-stack/backend.svg" alt="Backend: Node.js, Express, FastAPI, Supabase." width="49%">
+</p>
+<p align="center">
+  <img src="assets/tech-stack/databases.svg" alt="Databases: MySQL, PostgreSQL, MongoDB." width="49%">
+  <img src="assets/tech-stack/tools.svg" alt="Tools: Git, GitHub, Linux, Figma, WordPress." width="49%">
+</p>
 
 ## Achievements
 
