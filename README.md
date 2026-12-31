@@ -39,10 +39,7 @@
 
 ## Achievements
 
-| Achievement | Count |
-| --- | :---: |
-| Hackathon Winner | **3×** |
-| Hackathon Podium | **2×** |
+🥇 3× Hackathon Winner · 🥉 2× Hackathon Podium
 
 I build web applications and business tools that help people manage their work more effectively. I’m a Computer Systems Engineering student based in Monterrey, Mexico, and I enjoy working on software architecture and practical interfaces.
 
