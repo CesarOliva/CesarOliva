@@ -39,15 +39,15 @@
 
 ## Achievements
 
-🏆 **3× Hackathon Winner** · 🥉 **2× Hackathon Podium**
-
-I build web applications and business tools that help people manage their work more effectively. I’m a Computer Systems Engineering student based in Monterrey, Mexico, and I enjoy working on software architecture and practical interfaces.
+<img src="assets/achievements.svg" alt="Achievements: 3× Hackathon Winner and 2× Hackathon Podium. I build web applications and business tools that help people manage their work effectively. Computer Systems Engineering student based in Monterrey, Mexico." width="100%">
 
 ## Contact
 
-- [Portfolio](https://bycesaroliva.com)
-- [LinkedIn](https://www.linkedin.com/in/olivavc/)
-- [Email](mailto:cesaroliva.work@gmail.com)
+<p align="center">
+  <a href="https://bycesaroliva.com"><img src="assets/contact/portfolio.svg" alt="Portfolio: bycesaroliva.com" width="32%"></a>
+  <a href="https://www.linkedin.com/in/olivavc/"><img src="assets/contact/linkedin.svg" alt="LinkedIn: linkedin.com/in/olivavc" width="32%"></a>
+  <a href="mailto:cesaroliva.work@gmail.com"><img src="assets/contact/email.svg" alt="Email: cesaroliva.work@gmail.com" width="32%"></a>
+</p>
 
 ## Code stats
 
